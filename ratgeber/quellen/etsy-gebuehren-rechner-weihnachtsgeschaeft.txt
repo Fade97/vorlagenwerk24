@@ -87,3 +87,5 @@ LINKS: Weiterlesen
 - Rechnung schreiben als Kleinunternehmer: Pflichtangaben und Muster (§ 19 UStG) | rechnung-schreiben-kleinunternehmer.html
 
 CTA: Das Etsy Gewinn-Cockpit rechnet jede Bestellung automatisch durch: alle Gebührenarten, Umsatzsteuer für Kleinunternehmer, Offsite Ads, Rabatte und Gutscheine, dazu Gewinn pro Produkt und eine Monatsübersicht mit Diagrammen. Gebührensätze stehen an einer Stelle und lassen sich mit einer Zelle anpassen. Für Excel und LibreOffice, mit ausgefülltem Beispiel-Shop. https://www.etsy.com/de/listing/4538759214/?utm_source=website&utm_medium=guide&utm_campaign=etsy-weihnachtsgeschaeft
+
+CTA: Die Zahlen stehen, jetzt fehlt der Zeitplan? Der Weihnachtsgeschäft-Planer rechnet rückwärts von Versandschluss und letztem Produktionstag, zeigt mit einer Kapazitäts-Ampel, ob deine geplanten Stückzahlen in deine Wochenstunden passen, und warnt vor Material-Bestell-Deadlines. Mit Umsatz-Tracker bis KW 52, für Excel und LibreOffice. https://www.etsy.com/de/listing/4545048087/?utm_source=website&utm_medium=guide&utm_campaign=etsy-weihnachtsgeschaeft-planer
